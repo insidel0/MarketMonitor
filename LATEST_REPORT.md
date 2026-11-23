@@ -1,204 +1,200 @@
-# Neue Steuer-News — 16.11.2026
+# Neue Steuer-News — 23.11.2026
 
-**61 neue Beiträge von 14 Unternehmen**
+**61 neue Beiträge von 13 Unternehmen**
 
-## KPMG (3)
+## EY (3)
 
-- **Hessisches FG: Enge Auslegung der Lizenzschranke nach § 4j EStG**
-  https://kpmg.com/de/de/themen/2026/11/fg-hessen-lizenzschranke.html
-  > FG Hessen, 8 K 1324/22
-- **BMF: Verlagerung der elektronischen Buchführung und Festsetzung eines Verzögerungsgeldes**
-  https://kpmg.com/de/de/themen/2026/11/bmf-aeao-146-2026.html
-  > BMF-Schreiben v. 10.11.2026
-- **Arbeitsprogramm der EU-Kommission für 2027**
-  https://kpmg.com/de/de/themen/2026/11/eu-kom-arbeitsp-2027.html
-  > Arbeitsprogramm EU-Kommission v. 04.11.2026
+- **2026-11-12 — Zucker &amp; Co.: Gesetzgebungsupdate zu Änderungen bei den Verbrauchsteuern**
+  https://www.ey.com/de_de/technical/steuernachrichten/zucker-co-gesetzgebungsupdate-zu-aenderungen-bei-den-verbrauchsteuern
+  > Die Zuckergetränkesteuer soll kommen, allerdings später und mit einem geänderten Tarif. Für betroffene Unternehmen bedeutet dies mehr Vorbereitungszeit, aber auch neue Belastungsstufen. Dagegen distanziert sich die Koalition vom Vorhaben einer Kunststoffverpackungsteuer.
+- **2026-11-13 — Bundestag beschließt Jahressteuergesetz 2026**
+  https://www.ey.com/de_de/technical/steuernachrichten/bundestag-beschliesst-jahressteuergesetz-2026
+  > Wie üblich präsentiert sich das Jahressteuergesetz 2026 als bunter Strauß von Maßnahmen in verschiedensten Bereichen des Steuerrechts.
+- **2026-11-13 — Chancen auf Ausgleich der kalten Progression sinken**
+  https://www.ey.com/de_de/technical/steuernachrichten/chancen-auf-ausgleich-der-kalten-progression-sinken
+  > Die Koalition hat den Abschluss des Einkommensteuerreformgesetzes 2027 verschoben.
 
-## PricewaterhouseCoopers (PwC) (13)
+## KPMG (4)
 
-- **2026-11-16 — Freie Mitarbeit oder abhängige Beschäftigung? Wieder drei BS ...**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257853/freie-mitarbeit-oder-abhaengige-beschaeftigung-wieder-drei-bsg-verfahren-mit-moeglicher-praxisrelevanz/
-- **2026-11-16 — Neues BMF-Schreiben zu § 2b UStG: Vorsteuerpotenzial für kom ...**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257852/neues-bmf-schreiben-zu-2b-ustg-vorsteuerpotenzial-fuer-kommunale-entsorgungsbetriebe/
-  > Das BMF hat am 13. November 2026 ein neues Schreiben zur umsatzsteuerlichen Behandlung der kommunalen Entsorgungswirtschaft veröffentlicht. Im Fokus stehen Verwertungsumsätze und der damit verbundene Vorsteuerabzug bei Anwendung des § 2b UStG.
-- **2026-11-16 — Schuldzinsenabzug nach § 4 Abs. 4a EStG nach Formwechsel ein ...**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257851/schuldzinsenabzug-nach-4-abs-4a-estg-nach-formwechsel-einer-kapitalgesellschaft-in-eine-personengesellschaft-behandlung-des-uebernommenen-positiven-eigenkapitals-wie-eine-einlage/
-  > § 4 Abs. 4a des Einkommensteuergesetzes (EStG) ist im Rahmen mehrstöckiger Personengesellschaftsstrukturen auch auf eine Unterpersonengesellschaft anwendbar, an der keine natürliche Person als Gesellschafter beteiligt ist (Bestätigung der Rechtsprechung). Bei einem Formwechsel einer Kapitalgesellschaft in eine Personengesellschaft nach § 9 i.V.m. §§ 3 ff. des Umwandlungssteuergesetzes ist das von der Personengesellschaft übernommene positive (steuerbilanzielle) Eigenkapital der Kapitalgesellschaft normspezifisch als Einlage im Sinne des § 4 Abs. 4a Satz 2 EStG zu qualifizieren. Dies hat der Bundesfinanzhof (BFH) in einem aktuellen Urteil entschieden.
-- **2026-11-13 — § 8c KStG: Rücktrag statt Untergang**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257823/8c-kstg-ruecktrag-statt-untergang/
-  > Verlust im Jahr des Anteilsverkaufs – und trotzdem eine Steuererstattung für die Vorjahre? Der BFH macht es möglich, das BMF zieht jetzt offiziell nach!
-- **2026-11-13 — steuern + recht newsflash - 13. November 2026**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257802/steuern-recht-newsflash-13-november-2026/
-  > Bundestag beschließt das Jahressteuergesetz 2026
-- **2026-11-12 — Legal Shorts: BGH bestätigt Steuerhinterziehung bei innergem ...**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257791/legal-shorts-bgh-bestaetigt-steuerhinterziehung-bei-innergemeinschaftlichen-lieferungen-keine-straffreiheit-durch-verspaetete-zusammenfassende-meldungen/
-  > Wer die Zusammenfassenden Meldungen für innergemeinschaftliche Lieferungen verspätet und vollständig einreicht, mag zwar rückwirkend eine Umsatzsteuerbefreiung erlangen. Allerdings entfällt hierdurch nicht die Strafbarkeit wegen vollendeter Steuerhinterziehung. Dies hat der Bundesgerichtshof (BGH) mit Beschluss vom 5. August 2026 klargestellt.
-- **2026-11-12 — Dienstwagen, Pendelstrecke, Steuerfahndung: Warum falsche Ki ...**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257784/dienstwagen-pendelstrecke-steuerfahndung-warum-falsche-kilometerangaben-auch-den-arbeitgeber-betreffen/
-  > FG Niedersachsen, Urteil vom 21.01.2026 – 3 K 78/24 (rechtskräftig)
-- **2026-11-12 — steuern + recht aktuell, Ausgabe 45 vom 12. November 2026**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257781/steuern-recht-aktuell-ausgabe-45-vom-12-november-2026/
+- **Vertragsverletzungsverfahren: Steuervorschriften für Pensionsfonds und Lebensversicherungsgesellschaften**
+  https://kpmg.com/de/de/themen/2026/11/eu-vertragsverletzungsverfahren-pensionsfonds-lvges.html
+  > Pressemitteilung EU-Kommission v. 19.11.2026
+- **EuGH: Erstattung von Kapitalertragsteuer an eine Drittstaatengesellschaft – Schlussanträge der Generalanwältin**
+  https://kpmg.com/de/de/themen/2026/11/eugh-definitivbelastung-japan1.html
+  > Schlussanträge Generalanwältin C-533/25 (infocuria.curia.europa.eu)
+- **Gesetz zur Umsetzung des geänderten gemeinsamen Meldestandards über Finanzkonten – UPDATE: Zustimmung Bundesrat**
+  https://kpmg.com/de/de/themen/2026/03/FKAustG-Zusatzvereinbarung-2024.html
+  > BR-Drs. 630/26(B)
+- **Gesetz zum Informationsaustausch mit Drittstaaten über Plattform-Umsätze – UPDATE: Zustimmung Bundesrat**
+  https://kpmg.com/de/de/themen/2026/03/PStTG-Informationsaustausch-Drittstaaten.html
+  > BR-Drs. 628/26(B)
+
+## PricewaterhouseCoopers (PwC) (19)
+
+- **2026-11-23 — Ermittlung der wirtschaftlichen Eigentümer - Änderungen durc ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257981/ermittlung-der-wirtschaftlichen-eigentuemer-aenderungen-durch-die-eu-geldwaesche-verordnung/
+  > Ab dem 10.07.2027 wird die EU-Geldwäsche-Verordnung (EU) 2024/1624 („Verordnung“) in wesentlichen Teilen unmittelbar in allen EU-Mitgliedstaaten gelten. Anders als die bisherigen Geldwäscherichtlinien bedarf sie keiner Umsetzung in nationales Recht. Die Verordnung bringt grundlegende Änderungen für die Ermittlung der wirtschaftlichen Eigentümer von Gesellschaften mit sich und erweitert die Mitteilungspflichten für Gesellschaften aus Drittländern. Eine ausführliche Darstellung der Auswirkungen der EU-Geldwäsche-Verordnung auf die Ermittlung wirtschaftlicher Eigentümer (mit Beispielen) finden Sie in meinem Aufsatz „Ermittlung der wirtschaftlichen Eigentümer – Änderungen durch die EU-Geldwäsche-Verordnung“ in Der Betrieb (DB 2026, 2545 ff., Heft 42 vom 12.10.2026).
+- **2026-11-23 — Schließung von Mitbestimmungslücken? Der BMAS-Referentenentw ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257979/schliessung-von-mitbestimmungsluecken-der-bmas-referentenentwurf-vom-12-november-2026-zur-se-und-zum-statusverfahren/
+  > Vorrats-SE, Missbrauchsvermutungen und erleichterter Zugang zum Statusverfahren nach § 98 AktG – ein Überblick mit europarechtlicher Einordnung
+- **2026-11-23 — Legal Shorts: BFH begrenzt Versagung des Vorsteuerabzugs - H ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257978/legal-shorts-bfh-begrenzt-versagung-des-vorsteuerabzugs-hinterziehung-neben-der-lieferkette-reicht-nicht-aus/
+  > Der BFH hat mit Urteil vom 16.07.2026 (Az. V R 31/25) klargestellt, dass das Finanzamt den Vorsteuerabzug nicht beliebig versagen darf. Allein der Umstand, dass ein Lieferant Umsatzsteuer hinterzogen hat, indem er Vorsteuern aus Scheinrechnungen geltend machte, genügt nicht.
+- **2026-11-20 — Workforce Newsletter, Ausgabe 6, November 2026**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257968/workforce-newsletter-ausgabe-6-november-2026/
+  > Aktuelle Entwicklungen im Personalwesen
+- **2026-11-20 — Erste Anhaltspunkte für ein Steuervereinfachungsgesetz 2027**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257977/erste-anhaltspunkte-fuer-ein-steuervereinfachungsgesetz-2027/
+  > In dieser Woche sind erste mögliche Inhalte des sog. „Herbst-pakets“ in Gestalt eines Steuervereinfachungsgesetzes 2027 bekannt geworden. Im Wesentlichen werden Vereinfachungen im EStG, KStG, UmwStG und AStG diskutiert, die insbesondere auch Umstrukturierungen betreffen. Für Personengesellschaf-ten wird eine grundlegende Neufassung der Verlustverrech-nungsbeschränkung für beschränkt haftende Gesellschafter einer KG (§ 15a EStG) erwogen. Schließlich soll die internatio-nale Betriebsstättenbesteuerung auf ein neues Fundament ge-stellt werden.
+- **2026-11-20 — steuern + recht newsflash - 20. November 2026**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257967/steuern-recht-newsflash-20-november-2026/
+  > Erste Anhaltspunkte für ein Steuervereinfachungsgesetz 2027
+- **2026-11-20 — EU-Kommission: Vertragsverletzungsverfahren wegen Besteuerun ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257958/eu-kommission-vertragsverletzungsverfahren-wegen-besteuerung-von-pensionsfonds-und-lebensversicherungsgesellschaften/
+  > Die Kommission fordert Deutschland und sieben weitere Länder auf, ihre Rechtsvorschriften für die Besteuerung von Pensionsfonds und Lebensversicherungsgesellschaften mit dem freien Kapitalverkehr in der EU in Einklang zu bringen.
+- **2026-11-19 — Zur Frage der Betriebsaufspaltung und der erweiterten Kürzun ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257935/zur-frage-der-betriebsaufspaltung-und-der-erweiterten-kuerzung-beim-organtraeger-im-fall-der-ueberlassung-von-dachflaechen-fuer-den-betrieb-von-photovoltaikanlagen-an-eine-organgesellschaft/
+  > Der Bundesfinanzhof (BFH) hat in einem aktuellen Urteil entschieden, dass die Überlassung von Wirtschaftsgütern im Rahmen einer Betriebsaufspaltung von einer Kapitalgesellschaft (Organträgerin) an eine andere Kapitalgesellschaft (Organgesellschaft), die erweiterte Kürzung gemäß § 9 Nr. 1 Satz 2 des Gewerbesteuergesetzes (GewStG) bei der Organträgerin ausschließt, und damit die bisherige Rechtsprechung des BFH bestätigt.
+- **2026-11-19 — Legal Shorts: AI Act Compliance wird konkret - Erste Harmoni ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257931/legal-shorts-ai-act-compliance-wird-konkret-erste-harmonisierte-norm-setzt-massstab-fuer-das-ki-qualitaetsmanagement/
+  > Mit der EN 18286:2026 gibt es erstmals eine Harmonisierte Norm zur KI-Verordnung. Sie konkretisiert, wie Anbieter von Hochrisiko-KI-Systemen ein Qualitätsmanagementsystem nach Art. 17 KI-VO ausgestalten können. Die Anwendung der Norm ist freiwillig. Wer sie einhält, kann jedoch von der Konformitätsvermutung profitieren. Damit dürfte die EN 18286 in der Praxis erheblich an Bedeutung gewinnen.
+- **2026-11-19 — Konzernbesteuerung: Organschaft nur bei strikter Umsetzung d ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257927/konzernbesteuerung-organschaft-nur-bei-strikter-umsetzung-des-gewinnabfuehrungsvertrags/
+  > Der Bundesfinanzhof (BFH) hat in zwei Urteilen vom 14.10.2026 – I R 18/23 und I R 18,19/25 die Voraussetzungen einer körperschaft- und gewerbesteuerrechtlichen Organschaft konkretisiert. Der Gesetzgeber hat durch die Vorschriften über die Bildung einer solchen Organschaft eine praktisch sehr bedeutsame und viel genutzte Möglichkeit geschaffen, Gewinne und Verluste innerhalb eines Konzerns auch dann steuerlich miteinander verrechnen zu können, wenn grundsätzlich getrennt zu besteuernde Kapitalgesellschaften betroffen sind. Voraussetzung ist unter anderem, dass zwischen dem Organträger und der Organgesellschaft ein Gewinnabführungsvertrag (GAV) auf mindestens fünf Jahre abgeschlossen und während seiner gesamten Geltungsdauer durchgeführt wird. Die aktuellen BFH-Urteile I R 18/23 und I R 18,1 ...
+- **2026-11-19 — EuGH-Schlussanträge: Personenbezogene Daten als Entgelt für ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257926/eugh-schlussantraege-personenbezogene-daten-als-entgelt-fuer-die-nutzung-von-sozialen-netzwerken/
+  > Im Februar 2015 enthielt die Anmeldemaske von Facebook die Aussage „Facebook ist und bleibt kostenlos“. Dagegen ging der Bundesverband der Verbraucherzentralen und Verbraucherverbände vor. Nach den heute veröffentlichten Schlussanträgen der Generalanwältin könnte die Dateneinwilligung der Nutzer in der Tat eine Form der Zahlung darstellen.
+- **2026-11-19 — steuern + recht aktuell, Ausgabe 46 vom 19. November 2026**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257919/steuern-recht-aktuell-ausgabe-46-vom-19-november-2026/
   > Neues aus den Bereichen Gesetzgebung, Finanzverwaltung und Rechtsprechung
-- **2026-11-11 — Sector Shorts: Handelskongress Deutschland 2026 – Warum Händ ...**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257758/sector-shorts-handelskongress-deutschland-2026-warum-haendler-ihre-verrechnungspreise-jetzt-pruefen-sollten/
-  > KI-Agenten, die einkaufen. Werbeflächen als neues Geschäftsfeld. Lieferketten, die sich selbst steuern. Am 18. und 19. November 2026 diskutiert der 24. Handelskongress Deutschland in Berlin unter dem Motto „#BalancingRetail – Fortschritt im Handel gestalten. Werte leben. Erfolg neu denken“ wie Technologie, Geopolitik und ein dynamisches Konsumumfeld den Handel verändern. Eine Leitfrage des Kongresses lautet: Wie viel Entscheidung geben wir an Maschinen ab? Sie hat eine unmittelbar steuerliche Seite: Wo Entscheidungen getroffen und Risiken kontrolliert werden, ist aus Verrechnungspreissicht der Gewinn zu verorten. Wer Wertschöpfung neu, zwischen Zentrale und Landesgesellschaft, zwischen Mensch und KI, zwischen globaler Plattform und lokaler Filiale, verteilt, muss daher prüfen, ob das konze ...
-- **2026-11-11 — Elektronische Bekanntgabe von Steuerbescheiden ab 2027**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257710/elektronische-bekanntgabe-von-steuerbescheiden-ab-2027/
-  > Zum 1. Januar 2027 ändert sich die Art, in der Finanzämter Steuerbescheide und andere Verwaltungsakte bekannt geben. Daraus kann sich konkreter Handlungsbedarf für Unternehmer ergeben.
-- **2026-11-10 — Steuernachrichten zum Hören - Ausgabe 423, 9. November 2026**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257742/steuernachrichten-zum-hoeren-ausgabe-423-9-november-2026/
-  > Herzlich Willkommen zur vierhundertdreiundzwanzigsten Ausgabe unseres Steuern & Recht Podcasts – den PwC Steuernachrichten zum Hören. Angesichts wachsender Cyberrisiken klären wir in der heutigen Ausgabe die Frage, inwieweit die Geschäftsleitung persönlich für die IT-Sicherheit des Unternehmens verantwortlich ist.
-- **2026-11-10 — Drittes Schreiben des Bundesfinanzministeriums zur elektroni ...**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257709/drittes-schreiben-des-bundesfinanzministeriums-zur-elektronischen-rechnung/
-  > Für viele Unternehmer endet zum kommenden Jahreswechsel die Übergangsfrist für E-Rechnungen: Dann wird (mit Ausnahmen) bei Leistungen zwischen zwei in Deutschland ansässigen Unternehmern die Ausstellung von E-Rechnungen obligatorisch. Kurz vor diesem Stichtag hat das Bundesministerium der Finanzen (BMF) ein drittes Schreiben zur Einführung der elektronischen Rechnung veröffentlicht.
-- **2026-11-09 — Rat der EU genehmigt weitere Vorschriften zur Vereinfachung ...**
-  https://blogs.pwc.de/de/steuern-und-recht/article/257717/rat-der-eu-genehmigt-weitere-vorschriften-zur-vereinfachung-der-mehrwertsteuerregelung-fuer-online-verkaeufe/
-  > Der Rat der Europäischen Union hat heute weitreichende Erleichterungen und Vereinfachungen bei der Mehrwertsteuer für den Online-Handel beschlossen. Die neuen Vorschriften erweitern das bestehende System erheblich, um den bürokratischen Aufwand für Händler zu senken und Steuerhinterziehung im E-Commerce zu bekämpfen.
+- **2026-11-18 — Erste harmonisierte Norm zur KI-VO veröffentlicht: rechtlich ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257906/erste-harmonisierte-norm-zur-ki-vo-veroeffentlicht-rechtlicher-de-facto-standard-fuer-das-ki-spezifische-qualitaetsmanagement/
+  > Durch Veröffentlichung der Fundstelle der europäischen Norm EN 18286:2026 hat die Europäische Kommission die erste harmonisierte Norm im Sinne der KI-Verordnung geschaffen. Sie konkretisiert – deutlich detaillierter als die KI-VO – wie Anbieter von Hochrisiko-KI-Systemen (oder KI-Modellen) ein Qualitätsmanagementsystem nach Art. 17 KI-VO ausgestalten können. Die Anwendung der Norm ist rechtlich nicht verpflichtend. Wenn sie eingehalten wird, spricht aber eine Konformitätsvermutung für die Anbieter, was die Norm auch rechtlich zum De-facto-Standard für das QMS von Hochrisiko-KI-Systemen macht.
+- **2026-11-18 — Bundesregierung beschließt Senkung der Stromsteuer und Einfü ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257905/bundesregierung-beschliesst-senkung-der-stromsteuer-und-einfuehrung-eines-spritpreisdeckels/
+  > Die Regierungskoalition plant zum 1. Januar 2027 die Stromsteuer auf das europäische Mindestniveau zu senken und einen Spritpreisdeckel einzuführen.
+- **2026-11-18 — Anwendung des § 175b Abs. 1 AO auch bei korrigierter Datenüb ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257904/anwendung-des-175b-abs-1-ao-auch-bei-korrigierter-datenuebermittlung/
+  > § 175b Abs. 1 der Abgabenordnung (AO) ist auch dann anwendbar, wenn im ursprünglichen Steuerbescheid Daten berücksichtigt wurden, die materiell-rechtlich fehlerhaft sind, und der Mitteilungspflichtige später korrigierte Daten übermittelt. Auch bei der Angabe der einkommensteuerrechtlichen Rechtsgrundlage der Rente in Rentenbezugsmitteilungen handelt es sich um Daten im Sinne des § 93c AO, deren nicht zutreffende Berücksichtigung zur Änderung eines Steuerbescheids nach § 175b Abs. 1 AO führen kann. Dies hat der Bundesfinanzhof (BFH) in einem aktuellen Urteil entschieden.
+- **2026-11-17 — Formwechsel und Schuldzinsenabzug**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257884/formwechsel-und-schuldzinsenabzug/
+  > Kann das übernommene Eigenkapital einer GmbH nach einem Formwechsel in eine Personengesellschaft den Schuldzinsenabzug retten? Der BFH (IV R 10/24) sagt ganz klar: Ja!
+- **2026-11-17 — Zolltarifliche Einreihung von Teilsendungen nach AV 2a)**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257883/zolltarifliche-einreihung-von-teilsendungen-nach-av-2a/
+- **2026-11-17 — BFH: Verkündungstermine zum Landesgrundsteuergesetz Hamburg ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257882/bfh-verkuendungstermine-zum-landesgrundsteuergesetz-hamburg-und-hessen/
+  > Der Bundesfinanzhof (BFH) wird am 10. Dezember 2026 die Entscheidungen zum Landesgrundsteuergesetz Hamburg und Hessen verkünden.
+- **2026-11-17 — Steuer Shorts: Konzernfinanzierung im Visier - Anforderungen ...**
+  https://blogs.pwc.de/de/steuern-und-recht/article/257865/steuer-shorts-konzernfinanzierung-im-visier-anforderungen-an-konzerninterne-darlehen-und-treasury-dienstleistungen/
+  > Ende 2024 hat das Bundesfinanzministerium in einem Schreiben seine Vorgaben zum Zinsabzug bei konzerninternen Darlehen präzisiert. Damit wird klarer definiert, unter welchen Bedingungen Zinszahlungen steuerlich anerkannt werden.
 
 ## Deloitte (6)
 
-- **BMF: Auslegung des Inlandsbegriffs bei Tätigkeiten auf hoher See**
-  https://www.deloitte-tax-news.de/arbeitnehmerentsendung-personal/bmf-auslegung-des-inlandsbegriffs-bei-taetigkeiten-auf-hoher-see.html
-- **Dienstreisen in die USA: die oft unterschätzten steuerlichen Risiken**
-  https://www.deloitte-tax-news.de/arbeitnehmerentsendung-personal/dienstreisen-in-die-usa-die-oft-unterschaetzten-steuerlichen-risiken.html
-- **Bürokratieabbau bei Familienleistungen ab 2027: Auswirkungen für grenzüberschreitend tätige Beschäftigte**
-  https://www.deloitte-tax-news.de/arbeitnehmerentsendung-personal/buerokratieabbau-bei-familienleistungen-ab-2027-auswirkungen-fuer-grenzueberschreitend-taetige-beschaeftigte.html
-- **Israel: neue Steuervergünstigungen für Neueinwanderer und Rückkehrer**
-  https://www.deloitte-tax-news.de/arbeitnehmerentsendung-personal/israel-neue-steuerverguenstigungen-fuer-neueinwanderer-und-rueckkehrer.html
-- **Jahressteuergesetz 2026: Bundestag verabschiedet Gesetz**
-  https://www.deloitte-tax-news.de/steuern/unternehmensteuer/jahressteuergesetz-2026-bundestag-verabschiedet-gesetz.html
-- **BFH: Schachtelstrafe auch bei Gewinnkorrekturen nach Verständigungsverfahren**
-  https://www.deloitte-tax-news.de/steuern/internationales-steuerrecht/bfh-schachtelstrafe-auch-bei-gewinnkorrekturen-nach-verstaendigungsverfahren.html
+- **EuG: Keine Heilung eines missglückten innergemeinschaftlichen Dreiecksgeschäfts durch nachträgliche Ausstellung einer richtigen Rechnung**
+  https://www.deloitte-tax-news.de/steuern/indirekte-steuern-zoll/eug-keine-heilung-eines-missglueckten-innergemeinschaftlichen-dreiecksgeschaefts-durch-nachtraegliche-ausstellung-einer-richtigen-rechnung.html
+- **Umsatzsteuerlich rückwirkend, strafrechtlich zu spät – der BGH zur verspäteten Abgabe der Zusammenfassenden Meldung bei innergemeinschaftlichen Lieferungen**
+  https://www.deloitte-tax-news.de/steuern/indirekte-steuern-zoll/umsatzsteuerlich-rueckwirkend-strafrechtlich-zu-spaet-der-bgh-zur-verspaeteten-abgabe-der-zusammenfassenden-meldung-bei-innergemeinschaftlichen-lieferungen.html
+- **FG Berlin-Brandenburg: Vorsteuerabzug bei vorzeitig verwendetem Firmennamen auf dem Prüfstand**
+  https://www.deloitte-tax-news.de/steuern/indirekte-steuern-zoll/fg-berlin-brandenburg-vorsteuerabzug-bei-vorzeitig-verwendetem-firmennamen-auf-dem-pruefstand.html
+- **BMF: Steuerbefreiung bei der Vermietung von Grundstücken mit Betriebsvorrichtungen**
+  https://www.deloitte-tax-news.de/steuern/indirekte-steuern-zoll/bmf-steuerbefreiung-bei-der-vermietung-von-grundstuecken-mit-betriebsvorrichtungen.html
+- **KI in der steuerlichen Betriebsprüfung: Wie sich die Verrechnungspreisprüfung derzeit verändert**
+  https://www.deloitte-tax-news.de/transfer-pricing/ki-in-der-steuerlichen-betriebspruefung-wie-sich-die-verrechnungspreispruefung-derzeit-veraendert.html
+- **EU Kommission: Arbeitsprogramm für 2027**
+  https://www.deloitte-tax-news.de/steuern/internationales-steuerrecht/eu-kommission-arbeitsprogramm-fuer-2027.html
 
 ## Flick Gocke Schaumburg (4)
 
-- **OECD Statistik 2025: Ein Überblick über APA und MAP Verfahren**
-  https://www.fgs.de/news-and-insights/blog/detail/oecd-statistik-2025-ein-ueberblick-ueber-apa-und-map-verfahren
-- **Familienheim steuerfrei schenken: Chancen und Grenzen**
-  https://www.fgs.de/news-and-insights/blog/detail/familienheim-steuerfrei-schenken-chancen-und-grenzen
-- **Zollwert: EU-Design kann Einfuhren verteuern**
-  https://www.fgs.de/news-and-insights/blog/detail/zollwert-eu-design-kann-einfuhren-verteuern
-- **Die Eintragung unbekannter Erben im Gesellschaftsregister der eGbR**
-  https://www.fgs.de/news-and-insights/blog/detail/die-eintragung-unbekannter-erben-im-gesellschaftsregister-der-egbr
+- **JStG 2026: Änderungen im internationalen Steuerrecht und bei Forschungszulage**
+  https://www.fgs.de/news-and-insights/blog/detail/jstg-2026-aenderungen-im-internationalen-steuerrecht-und-bei-forschungszulage
+- **Lenkende Erbausschlagung: Irrtum über Erben kein Anfechtungsgrund**
+  https://www.fgs.de/news-and-insights/blog/detail/lenkende-erbausschlagung-irrtum-ueber-erben-kein-anfechtungsgrund
+- **Keine nachträgliche Straffreiheit bei Steuerhinterziehung durch rückwirkende Steuerbefreiung**
+  https://www.fgs.de/news-and-insights/blog/detail/keine-nachtraegliche-straffreiheit-bei-steuerhinterziehung-durch-rueckwirkende-steuerbefreiung
+- **Ende der Entstrickung ohne Entstrickung durch das JStG 2026?**
+  https://www.fgs.de/news-and-insights/blog/detail/ende-der-entstrickung-ohne-entstrickung-durch-das-jstg-2026
 
 ## Rödl & Partner (1)
 
-- **2026-11-15 — Ausgabe 44/2026: Schadensersatzklage bei Mehraufwand des Steuerberaters?**
-  https://www.roedl.com/insights/ausgabe-44-2026-schadensersatzklage-bei-mehraufwand-des-steuerberaters/
+- **2026-11-23 — Ausgabe 45/2026: Alle Jahre wieder – Reformen zum Jahreswechsel und eine PKW-Maut**
+  https://www.roedl.com/insights/ausgabe-45-2026-4-anker-early-tax-birds-duplikat/
 
-## RSM Ebner Stolz (1)
+## Baker Tilly (5)
 
-- **Bundestag beschließt Jahressteuergesetz 2026**
-  https://www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/allgemeine-steuerberatung/jahressteuergesetz-2026-115869.html
+- **E-Mails bei der Betriebsprüfung: BFH konkretisiert die Pflichten für Unternehmen**
+  https://www.bakertilly.de/beitrag/e-mails-bei-der-betriebspruefung-bfh-konkretisiert-die-pflichten-fuer-unternehmen
+- **Pillar 2: Kürzere Abgabefristen ab dem zweiten Anwendungsjahr**
+  https://www.bakertilly.de/beitrag/pillar-2-kuerzere-abgabefristen-ab-dem-zweiten-anwendungsjahr
+- **Baker Tilly berät Enerix bei der Übernahme durch MVV**
+  https://www.bakertilly.de/beitrag/baker-tilly-beraet-enerix-bei-der-uebernahme-durch-mvv
+- **Gescheiterte Zustellung der Kündigung: Keine erneute Betriebsratsanhörung erforderlich**
+  https://www.bakertilly.de/beitrag/gescheiterte-zustellung-der-kuendigung-keine-erneute-betriebsratsanhoerung-erforderlich
+- **13. Deutscher Vergabetag des DVNW: „Perfekte KI-Angebote“ im Realitätstest**
+  https://www.bakertilly.de/beitrag/13-deutscher-vergabetag-des-dvnw-perfekte-ki-angebote-im-realitaetstest
 
-## Baker Tilly (2)
+## PKF Fasselt (2)
 
-- **Baker Tilly Stellungnahme zur elektronischen Bekanntgabe von Steuerbescheiden erfolgreich**
-  https://www.bakertilly.de/beitrag/baker-tilly-stellungnahme-zur-elektronischen-bekanntgabe-von-steuerbescheiden-erfolgreich
-- **Betriebsveranstaltungen: Steuerfallen erkennen und vermeiden**
-  https://www.bakertilly.de/beitrag/betriebsveranstaltungen-steuerfallen-erkennen-und-vermeiden
+- **2026-11-23 — Auswirkungen der Neuregelung der Freistellungs- und Urlaubsverordnung NRW (FrUrlV NRW) auf die Bilanzierung von Urlaubsrückstellungen von Hochschulen des Landes Nordrhein-Westfalen**
+  https://www.pkf-fasselt.de/artikel/auswirkungen-der-neuregelung-der-freistellungs-und-urlaubsverordnung-nrw-frurlv-nrw-auf-die-bilanzierung-von-urlaubsrueckstellungen-von-hochschulen-des-landes-nordrhein-westfalen
+- **2026-11-18 — Recht auf Reparatur: Neue Pflichten für Hersteller und Verkäufer**
+  https://www.pkf-fasselt.de/artikel/recht-auf-reparatur-neue-pflichten-fuer-hersteller-und-verkaeufer
 
 ## ECOVIS KSO (5)
 
-- **Sozialversicherungswerte 2027: Das kommt auf Arbeitgeber und Beschäftigte zu**
-  https://ecovis-kso.com/blog/sozialversicherungswerte-2027-neue-grenzen/
-- **Gesellschafterdarlehen mit qualifiziertem Rangrücktritt im Strom- und Energiesteuerrecht**
-  https://ecovis-kso.com/blog/gesellschafterdarlehen-mit-qualifiziertem-rangruecktritt-im-strom-und-energiesteuerrecht/
-- **Vorsteuerabzug trotz verspäteter Mehrwertsteuer-Registrierung im EU-Ausland**
-  https://ecovis-kso.com/blog/vorsteuerabzug-trotz-verspaeteter-mehrwertsteuer-registrierung-im-eu-ausland/
-- **Verfahrensdokumentation: Was passiert, wenn sie fehlt?**
-  https://ecovis-kso.com/blog/verfahrensdokumentation-was-passiert-wenn-sie-fehlt/
-- **Markterschließungszuschüsse an verbundene Unternehmen: Was das BFH-Urteil 2026 entscheidet**
-  https://ecovis-kso.com/blog/markterschliessungszuschuesse-an-verbundene-unternehmen/
+- **§ 7g EStG: BFH zur Gewinngrenze beim Investitionsabzugsbetrag**
+  https://ecovis-kso.com/blog/bfh-zur-gewinngrenze-beim-investitionsabzugsbetrag/
+- **E-Mails in der Verrechnungspreisdokumentation: Was der BFH erlaubt**
+  https://ecovis-kso.com/blog/e-mails-in-der-verrechnungspreisdokumentation/
+- **Feiern, schenken, versteuern: Worauf Unternehmen bei der Weihnachtsfeier achten müssen**
+  https://ecovis-kso.com/blog/steuerfalle-weihnachtsfeier-worauf-unternehmen-achten-muessen/
+- **Lohnabrechnung in der Betriebsprüfung: Warum Compliance-Risiken selten durch die Gesetzeslage entstehen**
+  https://ecovis-kso.com/blog/lohnabrechnung-in-der-betriebspruefung/
+- **Werkstattrisiko in der Kaskoversicherung: BGH entlastet Versicherer**
+  https://ecovis-kso.com/blog/werkstattrisiko-in-der-kaskoversicherung/
 
-## POELLATH (5)
+## POELLATH (3)
 
-- **2026-11-10 — POELLATH berät die Gesellschafter von WorkMotion beim Verkauf an Upwork-Tochter Lifted Solutions**
-  https://www.pplaw.com/mandate/poellath-beraet-die-gesellschafter-von-workmotion-beim-verkauf-upwork-tochter-lifted
-- **2026-11-06 — „ITR World Tax Guide“ 2027**
-  https://www.pplaw.com/news/itr-world-tax-guide-2027
-- **2026-11-10 — JUVE Handbuch Wirtschaftskanzleien 2026/27 – Transaktionen - M&A, Private Equity und Venture Capital**
-  https://www.pplaw.com/news/juve-handbuch-wirtschaftskanzleien-202627-transaktionen-ma-private-equity-und-venture-capital
-- **2026-08-31 — Wegzugsbesteuerung mit Bezug zu Dubai und Spanien: POELLATH berät zur geschäftsleitenden Holding**
-  https://www.pplaw.com/mandate/wegzugsbesteuerung-mit-bezug-zu-dubai-und-spanien-poellath-beraet-zur-geschaeftsleitenden
-- **2026-08-26 — POELLATH in „Lexology Index: Real Estate 2026“**
-  https://www.pplaw.com/news/poellath-lexology-index-real-estate-2026
+- **2026-11-18 — POELLATH berät VSS Holding beim Verkauf von Vision System Store an Matt Optik Akustik**
+  https://www.pplaw.com/mandate/poellath-beraet-vss-holding-beim-verkauf-von-vision-system-store-matt-optik-akustik
+- **2026-11-17 — POELLATH berät Egeria beim Erwerb von END Armaturen und Watergates**
+  https://www.pplaw.com/mandate/poellath-beraet-egeria-beim-erwerb-von-end-armaturen-und-watergates
+- **2026-11-13 — POELLATH mit fünf Professionals in „Lexology Index: Private Funds 2027“ gelistet**
+  https://www.pplaw.com/news/poellath-mit-fuenf-professionals-lexology-index-private-funds-2027-gelistet
 
 ## Nexia (4)
 
-- **2026-12-10 — Nexia x Agicap: Vom Cash zum CFO-Cockpit – Liquidität, Planung und Reporting integriert steuern**
-  https://www.nexia.de/veranstaltungen/2026/nexia-x-agicap-vom-cash-zum-cfo-cockpit-liquiditaet-planung-und-reporting-integriert-steuern
-  > Live-Webinar 10.12.2026 | 10:00 – 11:00 Uhr online
-- **EFRAG veröffentlicht neue digitale Tools für freiwillige Nachhaltigkeitsberichte**
-  https://www.nexia.de/informationen/news/news-ansicht/efrag-veroeffentlicht-neue-digitale-tools-fuer-freiwillige-nachhaltigkeitsberichte
-  > EFRAG hat eine aktualisierte Version des digitalen Templates sowie des XBRL-Konverters für den freiwilligen Nachhaltigkeitsstandard veröffentlicht. Die neuen Werkzeuge…
-- **WPK aktualisiert Übersicht zu Ländern mit erhöhtem Geldwäscherisiko**
-  https://www.nexia.de/informationen/news/news-ansicht/wpk-aktualisiert-uebersicht-zu-laendern-mit-erhoehtem-geldwaescherisiko
-  > Die Wirtschaftsprüferkammer (WPK) hat ihre Übersicht der Länder mit erhöhtem Geldwäscherisiko auf Grundlage der aktuellen FATF-Mitteilungen angepasst.
-- **Kalte Progression: Warum die Steuerlast weiter steigt**
-  https://www.nexia.de/informationen/news/news-ansicht/kalte-progression-warum-die-steuerlast-weiter-steigt
-  > Die Einkommensteuerreform 2027 gleicht inflationsbedingte Steuermehrbelastungen nicht vollständig aus, während angespannte öffentliche Haushalte nach Einschätzung des IMK…
+- **2026-12-03 — Wenn Management zur Herausforderung wird – Teil 1**
+  https://www.nexia.de/veranstaltungen/2026/wenn-management-zur-herausforderung-wird-teil-1
+  > Live-Webinarreihe | 3 Termine 03.12.2026 Thema: Eine helfende Hand im Unternehmensmanagement
+- **Solarstrom vom eigenen Dach – trotzdem Stromsteuer?**
+  https://www.nexia.de/informationen/news/news-ansicht/solarstrom-vom-eigenen-dach-trotzdem-stromsteuer
+  > Wer auf mehreren Gebäuden Photovoltaikanlagen betreibt und den erzeugten Strom selbst nutzt, rechnet häufig mit steuerlichen Vorteilen. Doch die gemeinsame Fernsteuerung…
+- **Formwechsel: Eigenkapital zählt als Einlage**
+  https://www.nexia.de/informationen/news/news-ansicht/formwechsel-eigenkapital-zaehlt-als-einlage
+  > Wird eine GmbH in eine Personengesellschaft umgewandelt, stellt sich die Frage, wie das bisherige Eigenkapital steuerlich zu behandeln ist. Ein aktuelles BFH-Urteil…
+- **Einfachere Steuerabwicklung für Online-Verkäufe**
+  https://www.nexia.de/informationen/news/news-ansicht/einfachere-steuerabwicklung-fuer-online-verkaeufe
+  > Die EU will die Mehrwertsteuer auf Online-Verkäufe aus Nicht-EU-Ländern künftig einfacher und effizienter erheben. Ab Juli 2028 sollen die bisherigen Wertgrenzen bei der…
 
-## Noerr (1)
+## Dr. Kleeberg & Partner (4)
 
-- **Scheinselbständigkeit: Neue Selbständigkeit tot, neuer Zugang lebt**
-  https://www.noerr.com/de/insights/scheinselbstandigkeit-neue-selbstandigkeit-tot-neuer-zugang-lebt
+- **2026-11-23 — Verunglückte Organschaft mangels Durchführung des Gewinnabführungsvertrags**
+  https://www.kleeberg.de/2026/11/23/verunglueckte-organschaft-mangels-durchfuehrung-des-gewinnabfuehrungsvertrags/
+  > Der Bundesfinanzhof (BFH) hat mit Urteil vom 14.10.2026 entschieden, dass die Nichtdurchführung eines Gewinnabführungsvertrags (= GAV) im ersten Geltungsjahr der vereinbarten Mindestvertragslaufzeit die Anerkennung einer körperschaft- und gewerbesteuerrechtlichen Organschaft insgesamt ausschließt. Die Nichtdurchführung eines Gewinnabführungsvertrags im ersten Geltungsjahr der vereinbarten Mindestvertragslaufzeit schließt die Anerkennung einer körperschaft- und gewerbesteuerrechtlichen Organschaft insgesamt aus...
+- **2026-11-23 — BaFin-Prüfungsschwerpunkt 2027: Umsatzerlöse nach IFRS 15 im Fokus**
+  https://www.kleeberg.de/2026/11/23/bafin-pruefungsschwerpunkt-2027-umsatzerloese-nach-ifrs-15-im-fokus/
+  > Die BaFin hat ihren Prüfungsschwerpunkt für die Bilanzkontrolle 2027 veröffentlicht. Im Mittelpunkt steht die Bilanzierung von Umsatzerlösen nach IFRS 15. Zusätzlich werden die europäischen Prüfungsschwerpunkte der ESMA berücksichtigt, die insbesondere geopolitische Risiken, Restrukturierungen sowie Nachhaltigkeitsangaben betreffen. Kapitalmarktorientierte Unternehmen sollten die Anforderungen bereits bei der Aufstellung ihrer Abschlüsse für das Geschäftsjahr 2026 berücksichtigen....
+- **2026-11-23 — Kryptowährungen im Jahresabschluss: IDW-Hinweise für die Abschlussprüfung**
+  https://www.kleeberg.de/2026/11/23/kryptowaehrungen-im-jahresabschluss-idw-hinweise-fuer-die-abschlusspruefung/
+  > Kryptowährungen bringen besondere Herausforderungen für die Abschlussprüfung mit sich – von der Verwahrung privater Schlüssel bis zum Nachweis von Bestand und Rechten. Das IDW gibt nun einen praxisnahen Überblick über Risiken, Kontrollen und geeignete Prüfungsnachweise. Ausgangslage Die Prüfung von Unternehmen, die Kryptowährungen halten oder damit handeln, kann besondere Schwierigkeiten...
+- **2026-11-18 — Veröffentlichung des neuen Moduls IFRS 3-M3 in IDW RS FAB 50 und Änderungen in drei weiteren Verlautbarungen**
+  https://www.kleeberg.de/2026/11/18/veroeffentlichung-des-neuen-moduls-ifrs-3-m3-in-idw-rs-fab-50-und-aenderungen-in-drei-weiteren-verlautbarungen/
+  > Der FAB des IDW hat im Oktober 2026 das neue Modul IFRS 3-M3 der IFRS-Modulverlautbarung IDW RS FAB 50 verabschiedet. Dieses befasst sich mit der Bewertung von Vermögenswerten und Schulden bei Unternehmens­zusammenschlüssen unter gemeinsamer Kontrolle. Zudem wurden drei weitere Verlautbarungen infolge des neuen Moduls angepasst. Im Rahmen seiner Facharbeit...
 
-## KMLZ (1)
+## RWT (1)
 
-- **2026-11-13 — Antidumpingzölle: Längst kein reines China-Thema mehr**
-  https://www.kmlz.de/de/antidumpingzoelle-laengst-kein-reines-china-thema-mehr
-  > Die EU nimmt bei der Einführung von Antidumpingzöllen zunehmend auch Waren in den Fokus, die ihren Ursprung nicht in China, sondern in anderen Ländern haben. Diese Entwicklung wird teilweise mit Umgehungspraktiken, teilweise mit eigenständigen Dumpingmethoden in den betreffenden Ländern begründet. Dazu zählen unter anderem auch die USA. Antidumpingzölle werden damit zusehends auch für Unternehmer relevant, die bewusst keine Waren aus China beziehen.
-
-## Dr. Kleeberg & Partner (14)
-
-- **2026-11-16 — Überarbeiteter Deutscher Corporate Governance Kodex (DCGK) veröffentlicht**
-  https://www.kleeberg.de/2026/11/16/ueberarbeiteter-deutscher-corporate-governance-kodex-dcgk-veroeffentlicht/
-  > Nach einem umfassenden Konsultationsverfahren im Sommer 2026 hat die Regierungskommission am 10.11.2026 den neuen Deutschen Corporate Governance Kodex (DCGK) veröffentlicht. Durch Streichungen und Vereinfachungen erfolgt künftig eine Konzentration auf das Wesentliche. Es ist geplant, dass die neue Kodex-Fassung am 04.01.2027 im Bundesanzeiger veröffentlicht werden und anschließend in Kraft treten soll. Dann wird...
-- **2026-11-16 — CEAOB veröffentlicht technische Empfehlung für die Prüfung der Nachhaltigkeitsberichterstattung**
-  https://www.kleeberg.de/2026/11/16/ceaob-veroeffentlicht-technische-empfehlung-fuer-die-pruefung-der-nachhaltigkeitsberichterstattung/
-  > Das Committee of European Auditing Oversight Bodies (CEAOB) hat eine technische Empfehlung für einen europäischen Prüfungsstandard zur Nachhaltigkeitsberichterstattung mit begrenzter Sicherheit (Limited Assurance) veröffentlicht. Im Fokus stehen die Prüfung der doppelten Wesentlichkeit, der vollständige Prüfungsumfang sowie zusätzliche Anforderungen an die EU-Taxonomie und die digitale Berichterstattung. Hintergrund Das Committee of European...
-- **2026-11-16 — ISSB veröffentlicht Entwurf zu naturbezogenen Angaben in der Nachhaltigkeitsberichterstattung**
-  https://www.kleeberg.de/2026/11/16/issb-veroeffentlicht-entwurf-zu-naturbezogenen-angaben-in-der-nachhaltigkeitsberichterstattung/
-  > Das International Sustainability Standards Board (ISSB) hat im Oktober 2026 den Entwurf eines IFRS-Leitliniendokuments zu naturbezogenen Angaben veröffentlicht. Der Entwurf orientiert sich an den Empfehlungen der Taskforce on Nature-related Financial Disclosures (TNFD). Interessierte Unternehmen und weitere Stakeholder sind aufgerufen, bis zum 19.02.2027 Stellungnahmen einzureichen. Das International Sustainability Standards Board (ISSB) hat...
-- **2026-11-16 — Jahressteuergesetz 2026 passiert den Bundestag**
-  https://www.kleeberg.de/2026/11/16/jahressteuergesetz-2026-passiert-den-bundestag/
-  > Der Bundestag hat das Jahressteuergesetz 2026 beschlossen. Vorgesehen sind unter anderem höhere Nachzahlungs- und Erstattungszinsen, ungekürzte Freibeträge für Kinder mit Wohnsitz in anderen EU- oder EWR-Staaten sowie Einschränkungen beim Betriebsausgabenabzug für Barzahlungen. Auf die geplante Verschärfung im Reisekostenrecht wird verzichtet. Hintergrund Der Bundestag hat am 12.11.2026 nach 20-minütiger Aussprache den...
-- **2026-11-13 — BFH kündigt Entscheidungen zur Verfassungsmäßigkeit der Grundsteuer in Hamburg und Hessen an**
-  https://www.kleeberg.de/2026/11/13/bfh-kuendigt-entscheidungen-zur-verfassungsmaessigkeit-der-grundsteuer-in-hamburg-und-hessen-an/
-  > Der BFH hat die Verkündungstermine für die anhängigen Verfahren zum Landesgrundsteuergesetz Hamburg und Hessen in seiner Pressemitteilung vom 11.11.2026 bekannt gegeben. Mit der Grundsteuerreform wurde den Bundesländern per Öffnungsklausel im Grundgesetz (Art. 105 Abs. 2 Satz 1 GG i. V. m. Art. 72 Abs. 3 Satz 1 Nr. 7 GG) ermöglicht, eigene Grundsteuermodelle einzuführen. Die Bundesländer Hamburg und Hessen machten von der Öffnungsklausel Gebrauch und setzten...
-- **2026-11-13 — Zusammenstellung abweichender Auffassungen des IDW zu höchstrichterlicher Bilanzrechtsprechung**
-  https://www.kleeberg.de/2026/11/13/zusammenstellung-abweichender-auffassungen-des-idw-zu-hoechstrichterlicher-bilanzrechtsprechung/
-  > Das IDW hat sich im Rahmen seiner Facharbeit wiederholt mit höchstrichterlichen, insbesondere finanzgerichtlichen Entscheidungen zum Bilanzrecht auseinandergesetzt. Dabei wurden einzelne Entscheidungen hinsichtlich ihrer Anwendung auf die Handelsbilanz kritisch bewertet. Die nun vorliegende Arbeitshilfe stellt eine wertvolle Hilfestellung für die Praxis dar. Hintergrund Das Institut der Wirtschaftsprüfer (IDW) hat am 12.11.2026...
-- **2026-11-12 — BFH: Verständigungsvereinbarung begründet nicht automatische eine Gewinnminderung**
-  https://www.kleeberg.de/2026/11/12/bfh-verstaendigungsvereinbarung-begruendet-nicht-automatische-eine-gewinnminderung/
-  > Eine Verständigungsvereinbarung nach dem EU-Schiedsübereinkommen kann das körperschaftsteuerliche Einkommen nicht unabhängig von den nationalen Steuervorschriften mindern. Das hat der Bundesfinanzhof mit Urteil vom 02.09.2026 (Az. I R 39/23) entschieden. Auch § 175a AO schafft dafür keine eigenständige materiell-rechtliche Grundlage. Hintergrund: Nach § 8b Abs. 1 Satz 1 KStG bleiben bestimmte Beteiligungserträge bei der Ermittlung des Einkommens außer Ansatz. Von diesen Bezügen...
-- **2026-11-12 — IDW verabschiedet finalen Standard zur Erstellung von Nachhaltigkeitsinformationen (IDW S 107)**
-  https://www.kleeberg.de/2026/11/12/idw-verabschiedet-finalen-standard-zur-erstellung-von-nachhaltigkeitsinformationen-idw-s-107/
-  > Der HFA des IDW hat den finalen Standard IDW S 107 (09.2026) zur Erstellung von Nachhaltigkeitsinformationen verabschiedet. Dieser Standard konkretisiert die Anforderungen an die Auftragsannahme und -durchführung sowie an den Vermerk für die Erstellung und legt damit Grundsätze für entsprechende Leistungen durch Wirtschaftsprüfer fest. Der Hauptfachausschuss (HFA) des Instituts der Wirtschaftsprüfer in...
-- **2026-11-12 — Bundestag berät über elektronische Kassenpflicht ab 2028**
-  https://www.kleeberg.de/2026/11/12/bundestag-beraet-ueber-elektronische-kassenpflicht-ab-2028/
-  > Der Bundestag hat erstmals über einen Gesetzentwurf zur Verschärfung der Kassenpflicht beraten. Geplant sind ab 2028 elektronische Kassen mit zertifizierter Sicherheitseinrichtung für Unternehmen ab 100.000 EUR Gesamtumsatz, eine elektronische Belegbereitstellung und erweiterte Kontrollen. Das Gesetzgebungsverfahren läuft noch. Der Bundestag hat den Gesetzentwurf der Bundesregierung (BT-Drucks. 21/8867) zur Verschärfung der Kassenpflicht am 06.11.2026 erstmals beraten...
-- **2026-11-12 — IDW RS FAB 22: Ansatz, Bewertung und Anhangangaben zu strukturierten Finanzinstrumenten**
-  https://www.kleeberg.de/2026/11/12/idw-rs-fab-22-ansatz-bewertung-und-anhangangaben-zu-strukturierten-finanzinstrumenten/
-  > Der Fachausschuss Unternehmensberichterstattung (FAB) des IDW hat die IDW-Stellungnahme zur Rechnungslegung „Zur einheitlichen oder getrennten handelsrechtlichen Bilanzierung von strukturierten Finanzinstrumenten“ (IDW RS FAB 22) verabschiedet. Damit wird der zuletzt 2015 geänderte IDW RS HFA 22 ersetzt. Gegenüber dem Entwurf wurde die erstmalige Anwendung der finalen Stellungnahme um ein Jahr verschoben. Hintergrund Die am 14.10.2026 verabschiedete Stellungnahme ersetzt...
-- **2026-11-10 — BMF setzt EuGH- und BFH-Rechtsprechung um: Neue Grundsätze für die Vermietung von Grundstücken mit Betriebsvorrichtungen**
-  https://www.kleeberg.de/2026/11/10/bmf-setzt-eugh-und-bfh-rechtsprechung-um-neue-grundsaetze-fuer-die-vermietung-von-grundstuecken-mit-betriebsvorrichtungen/
-  > Mit Schreiben vom 19.10.2026 hat das Bundesministerium der Finanzen (BMF) die Rechtsprechung des EuGH und des BFH zur umsatzsteuerlichen Behandlung der Vermietung und Verpachtung von Betriebsvorrichtungen in den Umsatzsteuer-Anwendungserlass übernommen. Das bisher von der Finanzverwaltung vertretene zwingende Aufteilungsgebot zwischen steuerfreier Grundstücksüberlassung und steuerpflichtiger Überlassung von Betriebsvorrichtungen wird damit aufgehoben....
-- **2026-11-10 — Nationale Regeln für entwaldungsfreie Produkte**
-  https://www.kleeberg.de/2026/11/10/nationale-regeln-fuer-entwaldungsfreie-produkte/
-  > Der Deutsche Bundestag hat am 08.10.2026 erstmals über einen Gesetzentwurf zur Neuregelung des Rechts über entwaldungsfreie Produkte beraten. Gegenstand sind die behördliche Überwachung, Sorgfaltspflichten und Sanktionen bei Verstößen gegen die europäischen Vorgaben. Anschließend wird sich nun der Landwirtschaftsausschuss mit dem Entwurf befassen. Der Deutsche Bundestag hat am 08.10.2026 in...
-- **2026-11-10 — Green Claims Directive der EU vor dem Aus**
-  https://www.kleeberg.de/2026/11/10/green-claims-directive-der-eu-vor-dem-aus/
-  > Die Europäische Kommission hat die Rücknahme der geplanten Green Claims Directive angekündigt. Damit entfällt ein vorhergesehenes Regelwerk zur Konkretisierung von Nachweispflichten für Umweltaussagen. Die bereits geltenden verbraucherschutzrechtlichen Vorgaben der EmpCo-Richtlinie bleiben davon jedoch unberührt. Die Europäische Kommission hat am 04.11.2026 angekündigt, die geplante Green Claims Directive (GCD) zurückzunehmen. Der...
-- **2026-11-10 — § 8c KStG: Verlustrücktrag vor schädlichem Beteiligungserwerb bleibt möglich**
-  https://www.kleeberg.de/2026/11/10/%c2%a7-8c-kstg-verlustruecktrag-vor-schaedlichem-beteiligungserwerb-bleibt-moeglich/
-  > Das Bundesfinanzministerium hat seine Verwaltungsauffassung zu § 8c KStG mit dem Schreiben vom 26.10.2026 (V C 2 – S 2745-a/00039/008/077) angepasst und damit die Folgen des BFH-Urteils v. 16.07.2025 (Az. I R 1/23) für den Verlustrücktrag bei einem schädlichen Beteiligungserwerb aufgegriffen. Der BFH hat im Jahr 2025 entschieden, dass § 8c KStG den Rücktrag negativer Einkünfte nicht ausschließt, die im Wirtschaftsjahr des...
-
-## SONNTAG & Partner (1)
-
-- **Sonderinformation: Mietsicherheit in der Mieterinsolvenz**
-  https://www.sonntag-partner.de/sonderinformation-mietsicherheit-in-der-mieterinsolvenz/
+- **Webinar RWT-Expertentalks: Arbeitsrecht im Unternehmensalltag – Die Personalakte: Was Arbeitgeber wissen müssen**
+  https://www.rwt-gruppe.de/news/webinar-rwt-expertentalks-arbeitsrecht-im-unternehmensalltag-die-personalakte-was-arbeitgeber-wissen-muessen.html
 
 ---
-*Abruf: 16.11.2026 16:40 UTC*
+*Abruf: 23.11.2026 18:54 UTC*
