@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_run": "2026-11-30T19:52:41.320651+00:00",
+  "last_run": "2026-12-07T20:25:51.119439+00:00",
   "seen": {
     "ey": [
       "https://www.ey.com/de_de/technical/steuernachrichten/wichtige-steuertermine13",
@@ -496,7 +496,23 @@
       "https://blogs.pwc.de/de/steuern-und-recht/article/258034/zollrecht-aktuell-november-2026-2/",
       "https://blogs.pwc.de/de/steuern-und-recht/article/258016/legal-shorts-umnutzung-von-buero-in-wohnraum/",
       "https://blogs.pwc.de/de/steuern-und-recht/article/258013/lohnsteuer-richtlinien-2027-was-sich-fuer-arbeitgeber-und-lohnabrechnung-aendert/",
-      "https://blogs.pwc.de/de/steuern-und-recht/article/258012/bmf-entwurf-eines-gesetzes-zur-weiterentwicklung-der-grunderwerbsteuer/"
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258012/bmf-entwurf-eines-gesetzes-zur-weiterentwicklung-der-grunderwerbsteuer/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258247/ueberlassung-von-ausruestungsgegenstaenden-an-einen-subunternehmer/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258246/pwc-tax-insurance-newsflash-november-2026/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258245/pwc-transfer-pricing-perspectives-dach-ausgabe-72/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258244/ipcei-foerderung-warum-der-zuwendungsbescheid-erst-der-anfang-ist/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258221/zollrecht-aktuell-dezember-2026-1/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258201/eugh-vorlage-zur-steuerpflicht-der-vermietung-von-fahrzeug-abstellflaechen-im-rahmen-eines-automarktes/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258198/steuern-recht-aktuell-ausgabe-48-vom-3-dezember-2026/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258195/adv-verfahren-bulle-baer-modell-zur-verfassungsmaessigkeit-der-rueckwirkenden-anwendung-des-in-2-abs-5-umwstg-2006-enthaltenen-verlustverrechnungsverbots/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258222/stromsteuersenkung-fuer-alle-verbraucher-ab-2027/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258189/eu-richtlinienentwurf-abschaffung-der-150-euro-grenze-fuer-ioss-und-plattformregelung/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258188/legal-shorts-gas-reservekraftwerke-erste-zuschlaege-fuehren-zu-schwerpunkten-in-nrw-ausgestaltung-der-2-runde-in-heisser-diskussion/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258186/legal-shorts-managed-services-in-infrastruktur-grossprojekten-wenn-recht-zur-operativen-steuerungsaufgabe-wird/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258157/ein-betrieb-statt-zwei-kanzleien/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258155/umsatzsteuer-newsletter-ausgabe-11-november-2026/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258140/legal-shorts-industriestrompreis-2026-bis-2028-neue-entlastung-fuer-energieintensive-unternehmen/",
+      "https://blogs.pwc.de/de/steuern-und-recht/article/258138/legal-shorts-umnutzung-von-buero-in-wohnraum/"
     ],
     "deloitte": [
       "https://www.deloitte-tax-news.de/arbeitnehmerentsendung-personal/thema-des-monats/neuntes-steuerberatungsaenderungsgesetz-1000-euro-entlastungspraemie-vorerst-gescheitert.html",
@@ -593,7 +609,9 @@
       "https://www.deloitte-tax-news.de/steuern/unternehmensteuer/bfh-ertragsteuerliche-organschaft-erfordert-tatsaechliche-durchfuehrung-des-gewinnabfuehrungsvertrags-waehrend-seiner-gesamten-geltungsdauer.html",
       "https://www.deloitte-tax-news.de/steuern/unternehmensteuer/bfh-dachflaechenueberlassung-und-erweiterte-grundstueckskuerzung-im-organkreis.html",
       "https://www.deloitte-tax-news.de/steuern/grundsteuer-grunderwerbsteuer/fg-baden-wuerttemberg-konzerninterne-dienstleistungen-und-paragraph-6a-grestg.html",
-      "https://www.deloitte-tax-news.de/steuern/grundsteuer-grunderwerbsteuer/gesetz-zur-weiterentwicklung-der-grunderwerbsteuer-bmf-legt-referentenentwurf-vor.html"
+      "https://www.deloitte-tax-news.de/steuern/grundsteuer-grunderwerbsteuer/gesetz-zur-weiterentwicklung-der-grunderwerbsteuer-bmf-legt-referentenentwurf-vor.html",
+      "https://www.deloitte-tax-news.de/steuern/arbeitnehmerbesteuerung-sozialversicherung/bfh-steuerfreie-uebertragung-von-pensionsverpflichtungen-auf-einen-pensionsfonds.html",
+      "https://www.deloitte-tax-news.de/steuern/unternehmensteuer/bfh-rueckwirkendes-verlustverrechnungsverbot-beim-bulle-baer-modell.html"
     ],
     "fgs": [
       "https://www.fgs.de/news-and-insights/blog/detail/neuerungen-bei-der-besteuerung-von-fremdwaehrungsgewinnen-im-privatvermoegen-zweifel-an-der-besteuerung-von-fremdwaehrungsfestgeldanlagen-handlungsbedarf-fuer-die-praxis",
@@ -688,7 +706,11 @@
       "https://www.fgs.de/news-and-insights/blog/detail/keine-nachtraegliche-straffreiheit-bei-steuerhinterziehung-durch-rueckwirkende-steuerbefreiung",
       "https://www.fgs.de/news-and-insights/blog/detail/ende-der-entstrickung-ohne-entstrickung-durch-das-jstg-2026",
       "https://www.fgs.de/news-and-insights/blog/detail/15-astg-verschaerfung-statt-vereinfachung",
-      "https://www.fgs.de/news-and-insights/blog/detail/gesetzesaenderung-zur-besteuerung-von-earn-out"
+      "https://www.fgs.de/news-and-insights/blog/detail/gesetzesaenderung-zur-besteuerung-von-earn-out",
+      "https://www.fgs.de/news-and-insights/blog/detail/oecd-peer-reviews-neue-peer-review-reports-zu-deutschen-verstaendigungsverfahren-fuer-2018-bis-2023",
+      "https://www.fgs.de/news-and-insights/blog/detail/internationale-zustaendigkeit-deutscher-gerichte-im-erbfall-gewoehnlicher-aufenthalt-und-bleibewille-bei-demenz",
+      "https://www.fgs.de/news-and-insights/blog/detail/cyberrisiken-pruefen-lassen-was-der-neue-idw-pruefungshinweis-leistet",
+      "https://www.fgs.de/news-and-insights/blog/detail/beistellungen-in-lieferketten-neue-klarstellungen-durch-das-eug"
     ],
     "roedl": [
       "https://www.roedl.com/insights/ausgabe-19-2026-gewinnausschuettung-zeit-vor-aufloesung-gesellschaft-liquidation/",
@@ -747,7 +769,8 @@
       "https://www.roedl.com/insights/ausgabe-43-2026-abschaffung-papierbelegpflicht/",
       "https://www.roedl.com/insights/ausgabe-44-2026-schadensersatzklage-bei-mehraufwand-des-steuerberaters/",
       "https://www.roedl.com/insights/ausgabe-45-2026-4-anker-early-tax-birds-duplikat/",
-      "https://www.roedl.com/insights/ausgabe-46-2026-bratwurst-umsatzsteuer-einheitlicher-betrieb/"
+      "https://www.roedl.com/insights/ausgabe-46-2026-bratwurst-umsatzsteuer-einheitlicher-betrieb/",
+      "https://www.roedl.com/insights/ausgabe-47-2026-4-bfh-grestg-insovenz-lohnsteuer-stb/"
     ],
     "kmlz": [
       "https://www.kmlz.de/de/eugh-umsatzsteuerliche-behandlung-von-verrechnungspreisanpassungen",
@@ -1040,7 +1063,15 @@
       "https://www.kleeberg.de/2026/11/25/energiepreise-stromsteuer-soll-sinken-und-spritpreisdeckel-kommen/",
       "https://www.kleeberg.de/2026/11/24/einfluss-einer-gewerbesteuerrueckstellung-auf-die-hoehe-des-gewinns-aus-der-veraeusserung-eines-mitunternehmeranteils/",
       "https://www.kleeberg.de/2026/11/24/steuervereinfachungsgesetz-aenderungen-in-zahlreichen-steuerbereichen-geplant/",
-      "https://www.kleeberg.de/2026/11/24/tabaksteuer-bundesrat-stimmt-korrektur-der-inkrafttretensregelung-zu/"
+      "https://www.kleeberg.de/2026/11/24/tabaksteuer-bundesrat-stimmt-korrektur-der-inkrafttretensregelung-zu/",
+      "https://www.kleeberg.de/2026/12/07/bilanzierung-von-lohnfortzahlung-bei-freistellung-im-rahmen-von-abfindungsrueckstellungen-nach-hgb-und-ifrs/",
+      "https://www.kleeberg.de/2026/12/07/anforderungen-an-ein-auf-basis-des-vergleichswertverfahrens-zum-nachweis-eines-niedrigeren-gemeinen-werts-erstellten-sachverstaendigengutachtens/",
+      "https://www.kleeberg.de/2026/12/04/idw-verabschiedet-finalen-pruefungsstandard-zum-ertragsteuerinformationsbericht-idw-ps-440/",
+      "https://www.kleeberg.de/2026/12/04/zwei-kanzleien-ein-freiberuflicher-betrieb-bfh-konkretisiert-abgrenzung/",
+      "https://www.kleeberg.de/2026/12/02/spaetere-rueckforderung-keine-automatische-rueckstellung-im-einnahmenjahr/",
+      "https://www.kleeberg.de/2026/12/02/basiszinssatz-nach-idw-s-1-bleibt-zum-01-12-2026-gerundet-bei-375/",
+      "https://www.kleeberg.de/2026/12/02/uebertragung-von-versorgungsverpflichtungen-auf-einen-pensionsfonds/",
+      "https://www.kleeberg.de/2026/12/01/basiszinssatz/"
     ],
     "rwt": [
       "https://www.rwt-gruppe.de/news/rwt-webinar-besteuerung-von-kryptowaehrungen-update-2026.html",
@@ -1183,7 +1214,8 @@
       "https://www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/nachfolgeplanung/beschaeftigtenzahl-bei-erbschaftsteuerlichen-lohnsummenregelung-115461.html",
       "https://www.ebnerstolz.de/de/unser-angebot/leistungen/consulting/management-consulting/strategy-transformation/kursbestimmung-agrar-ernaehrung-2026-114873.html",
       "https://www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/allgemeine-steuerberatung/jahressteuergesetz-2026-115869.html",
-      "https://www.ebnerstolz.de/de/unser-angebot/leistungen/rechtsberatung/prozessfuehrung-und-schiedsverfahren/wirtschaftswoche-rsm-ebner-stolz-sowie-dr.-benjamin-fritz-ll.m.-dr.-carsten-witzke-und-dr.-christian-steger-von-foerster-unter-den-top-beratern-fuer-prozessfuehrung-litigation-und-schiedsverfahren-in-deutschland-116576.html"
+      "https://www.ebnerstolz.de/de/unser-angebot/leistungen/rechtsberatung/prozessfuehrung-und-schiedsverfahren/wirtschaftswoche-rsm-ebner-stolz-sowie-dr.-benjamin-fritz-ll.m.-dr.-carsten-witzke-und-dr.-christian-steger-von-foerster-unter-den-top-beratern-fuer-prozessfuehrung-litigation-und-schiedsverfahren-in-deutschland-116576.html",
+      "https://www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/zollrecht-energiesteuer-aussenwirtschaft/usa-exporte-anforderungen-2027-116957.html"
     ],
     "forvis_mazars": [
       "https://www.forvismazars.com/de/de/ueber-uns/aktuelles/nachrichten/mandant-merck-erhaelt-auszeichnungen-fuer-esg-report",
@@ -1322,7 +1354,10 @@
       "https://www.bakertilly.de/beitrag/gescheiterte-zustellung-der-kuendigung-keine-erneute-betriebsratsanhoerung-erforderlich",
       "https://www.bakertilly.de/beitrag/13-deutscher-vergabetag-des-dvnw-perfekte-ki-angebote-im-realitaetstest",
       "https://www.bakertilly.de/beitrag/drittparteienrisikomanagement-wie-die-neuen-eba-leitlinien-nicht-ikt-dienstleistungen-erfassen",
-      "https://www.bakertilly.de/beitrag/elektronische-steuerbescheide-ab-112027-was-sich-aendert-besteht-handlungsbedarf"
+      "https://www.bakertilly.de/beitrag/elektronische-steuerbescheide-ab-112027-was-sich-aendert-besteht-handlungsbedarf",
+      "https://www.bakertilly.de/beitrag/e-rechnung-bmf-schafft-erleichterungen-fuer-den-jahreswechsel",
+      "https://www.bakertilly.de/beitrag/betriebsrat-erst-nach-schliessungsbeschluss-gewaehlt-sozialplan-trotzdem-erzwingbar",
+      "https://www.bakertilly.de/beitrag/grenzgaenger-aus-frankreich-was-deutsche-arbeitgeber-beim-homeoffice-beachten-muessen"
     ],
     "freshfields": [
       "https://www.freshfields.com/en/our-thinking/podcasts/esg-trends-to-watch-in-2026",
@@ -1330,7 +1365,8 @@
       "https://www.freshfields.com/en/our-thinking/campaigns/clarity-in-antitrust",
       "https://www.freshfields.com/en/our-thinking/campaigns/foreign-investment-monitor",
       "https://www.freshfields.com/en/our-thinking/campaigns/2026-data-law-trends",
-      "https://www.freshfields.com/en/our-thinking/campaigns/trump-2.0-a-us-and-global-perspective"
+      "https://www.freshfields.com/en/our-thinking/campaigns/trump-2.0-a-us-and-global-perspective",
+      "https://www.freshfields.com/en/our-thinking/campaigns/2027-data-law-trends"
     ],
     "pkf_fasselt": [
       "https://www.pkf-fasselt.de/artikel/aussenpruefungsordnung-apo-statt-betriebspruefungsordnung-bpo-2000-was-lange-waehrt-wird-endlich-gut",
@@ -1482,7 +1518,19 @@
       "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-11-26/anteil-immobilie",
       "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-11-26/editorial-11-26",
       "https://www.pkf-fasselt.de/artikel/auswirkungen-der-neuregelung-der-freistellungs-und-urlaubsverordnung-nrw-frurlv-nrw-auf-die-bilanzierung-von-urlaubsrueckstellungen-von-hochschulen-des-landes-nordrhein-westfalen",
-      "https://www.pkf-fasselt.de/artikel/recht-auf-reparatur-neue-pflichten-fuer-hersteller-und-verkaeufer"
+      "https://www.pkf-fasselt.de/artikel/recht-auf-reparatur-neue-pflichten-fuer-hersteller-und-verkaeufer",
+      "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-12-26/handgeld-profifussball",
+      "https://www.pkf-fasselt.de/artikel/e-rechnung-bmf-konkretisiert-uebergangsregelungen-zur-umstellung-auf-e-rechnungen",
+      "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-12-26/auslandsdividende",
+      "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-12-26/umsatzsteuer-jahreserklaerung",
+      "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-12-26/grenzueberschreitende-verschmelzung",
+      "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-12-26/it-ausfall",
+      "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-12-26/umsetzung-eu-ai-act",
+      "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-12-26/server-in-deutschland",
+      "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-12-26/gmbh-darlehen",
+      "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-12-26/ertragsteuerinformationsbericht",
+      "https://www.pkf.de/pkf-magazin/ausgaben/2026/ausgabe-12-26/editorial-12-26",
+      "https://www.pkf-fasselt.de/artikel/elektronische-entgeltunterlagen-befreiung-noch-bis-ende-2026-beantragen"
     ],
     "bansbach": [
       "https://www.bansbach-gruppe.de/bansbach-blog/finfluencer-als-rendite-falle-die-risiken-bei-den-aktien-tipps-auf-social-media/",
@@ -1640,7 +1688,11 @@
       "https://ecovis-kso.com/blog/teilentgeltliche-uebertragung-modifizierte-trennungstheorie/",
       "https://ecovis-kso.com/blog/nichtzulassungsbeschwerde-warum-zehn-belegkartons-nicht-reichen/",
       "https://ecovis-kso.com/blog/umsatzsteuer-auf-gesundheits-apps/",
-      "https://ecovis-kso.com/blog/transparenzregister-faq-haeufige-fragen-und-antworten/"
+      "https://ecovis-kso.com/blog/transparenzregister-faq-haeufige-fragen-und-antworten/",
+      "https://ecovis-kso.com/blog/krypto-etp-und-spot-etf-steuerliche-unterschiede/",
+      "https://ecovis-kso.com/blog/umsatzsteuer-im-hotel/",
+      "https://ecovis-kso.com/blog/ki-im-recruiting-was-unternehmen-rechtlich-beachten-muessen/",
+      "https://ecovis-kso.com/blog/fehler-im-lagebericht/"
     ],
     "poellath": [
       "https://www.pplaw.com/mandate/poellath-beraet-den-muenchner-kamera-und-lichthersteller-arri",
@@ -1721,7 +1773,10 @@
       "https://www.pplaw.com/mandate/poellath-beraet-vss-holding-beim-verkauf-von-vision-system-store-matt-optik-akustik",
       "https://www.pplaw.com/mandate/poellath-beraet-egeria-beim-erwerb-von-end-armaturen-und-watergates",
       "https://www.pplaw.com/news/poellath-mit-fuenf-professionals-lexology-index-private-funds-2027-gelistet",
-      "https://www.pplaw.com/mandate/poellath-hat-eine-britisch-juedische-familie-erfolgreich-bei-einer"
+      "https://www.pplaw.com/mandate/poellath-hat-eine-britisch-juedische-familie-erfolgreich-bei-einer",
+      "https://www.pplaw.com/mandate/poellath-beraet-die-eigentuemer-der-amiconsult-gmbh-beim-zusammenschluss-mit-athegis",
+      "https://www.pplaw.com/news/17-poellath-anwaeltinnen-und-anwaelte-lexology-index-germany-2027-ausgezeichnet",
+      "https://www.pplaw.com/mandate/poellath-beraet-elvaston-bei-strategischer-minderheitsbeteiligung-durch-pact-capital"
     ],
     "nexia": [
       "https://www.nexia.de/informationen/aktuelles/veranstaltungen/2026/transfer-pricing-update-2026",
@@ -1853,7 +1908,13 @@
       "https://www.nexia.de/informationen/news/news-ansicht/bmf-legt-referentenentwurf-zur-grunderwerbsteuer-vor",
       "https://www.nexia.de/informationen/news/news-ansicht/bundesregierung-beschliesst-neues-arbeitsrechtspaket",
       "https://www.nexia.de/informationen/news/news-ansicht/gewinnabfuehrungsvertrag-fehler-im-ersten-jahr-sind-fatal",
-      "https://www.nexia.de/informationen/news/news-ansicht/neue-kapitalkostenempfehlung-des-faub-des-idw-mit-stand-19102026-veroeffentlicht"
+      "https://www.nexia.de/informationen/news/news-ansicht/neue-kapitalkostenempfehlung-des-faub-des-idw-mit-stand-19102026-veroeffentlicht",
+      "https://www.nexia.de/veranstaltungen/2026/jahressteueraenderungsgesetz-und-aktuelle-entwicklungen-in-der-rechnungslegung",
+      "https://www.nexia.de/veranstaltungen/2026/lohn-2027-was-arbeitgeber-jetzt-bei-der-lohnabrechnung-wissen-muessen",
+      "https://www.nexia.de/informationen/news/news-ansicht/photovoltaik-steuerfrei-heisst-auch-ohne-abschreibung",
+      "https://www.nexia.de/informationen/news/news-ansicht/bfh-kein-rechtsschutz-gegen-schenkungsteuerbescheid-ueber-0-euro",
+      "https://www.nexia.de/informationen/news/news-ansicht/vorzeitige-vertragsbeendigung-bmf-konkretisiert-umsatzsteuerfolgen",
+      "https://www.nexia.de/informationen/news/news-ansicht/haushaltsbegleitgesetz-2027-das-aendert-sich"
     ],
     "noerr": [
       "https://www.noerr.com/de/insights/fusionskraftwerke-in-deutschland-und-der-eu",
@@ -1985,7 +2046,8 @@
       "https://www.sonntag-partner.de/vier-sterne-im-juve-handbuch-steuern-2026/",
       "https://www.sonntag-partner.de/fuenf-sterne-im-juve-handbuch-wirtschaftskanzleien-2026-2027/",
       "https://www.sonntag-partner.de/sonderinformation-mietsicherheit-in-der-mieterinsolvenz/",
-      "https://www.sonntag-partner.de/sonderinformation-ertragsteuerliche-organschaft-bfh-konkretisiert-die-anforderungen-an-die-durchfuehrung-von-gewinnabfuehrungsvertraegen-weiter/"
+      "https://www.sonntag-partner.de/sonderinformation-ertragsteuerliche-organschaft-bfh-konkretisiert-die-anforderungen-an-die-durchfuehrung-von-gewinnabfuehrungsvertraegen-weiter/",
+      "https://www.sonntag-partner.de/sonderinformation-begleitende-entgeltunterlagen-sind-digital-zu-fuehren/"
     ]
   }
 }
